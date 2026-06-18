@@ -38,7 +38,6 @@ buildNumber.properties
 # IDE
 .idea/
 *.iml
-.vscode/
 .settings/
 .classpath
 .project
@@ -46,3 +45,5 @@ buildNumber.properties
 # OS files
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
